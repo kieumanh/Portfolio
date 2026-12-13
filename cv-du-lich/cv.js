@@ -23,12 +23,24 @@ function showPanel(open) {
   panel.hidden = !open;
   settings.setAttribute('aria-expanded', String(open));
 }
+menuButton.hidden = false;
+byId('print').hidden = false;
 menuButton.addEventListener('click', () => {
   showMenu(!menu.classList.contains('open'));
   if (menu.classList.contains('open')) navItems[0].focus({preventScroll:true});
 });
 settings.addEventListener('click', () => showPanel(panel.hidden));
 document.addEventListener('click', event => {
+  if (menu.classList.contains('open')) {
+    const link = event.target.closest('a[href^="#"]');
+    if (link && menu.contains(link)) {
+      const target = byId(link.hash.slice(1));
+      if (target) {
+        target.setAttribute('tabindex', '-1');
+        target.focus({preventScroll:true});
+      }
+    }
+  }
   if (!menuButton.contains(event.target)) showMenu(false);
   if (!music.contains(event.target)) showPanel(false);
 });

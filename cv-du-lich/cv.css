@@ -391,3 +391,17 @@ footer button {gap:6px;font-weight:600;color:var(--plum);min-height:40px}
   .projects article+article {margin:0}
   .projects h3 {color:var(--plum);text-decoration:underline;text-underline-offset:2pt}
 }
+
+/* Keep all navigation available even if scripts are blocked. */
+.core-strength { color:var(--plum); font-weight:700 }
+#digital + #fit {margin-top:12px}
+@media screen and (max-width:970px) {
+  .nav:has(#menuButton[hidden]) {flex-wrap:wrap;border-radius:24px}
+  .nav:has(#menuButton[hidden]) .links {
+    position:static;display:flex;order:3;flex-direction:row;flex-wrap:wrap;
+    justify-content:center;gap:0 18px;padding:0;width:100%;box-shadow:none;background:none
+  }
+  .nav:has(#menuButton[hidden]) .links a {font-size:.78rem;min-height:32px}
+  body:has(#menuButton[hidden]) .hero-inner {padding-top:180px}
+  html:has(#menuButton[hidden]) {scroll-padding-top:162px}
+}
