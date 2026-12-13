@@ -134,6 +134,12 @@ function handleHash() {
   }
 }
 window.addEventListener('hashchange', handleHash);
+document.querySelectorAll('a[href="#vision"]').forEach(link => {
+  link.addEventListener('click', () => {
+    const vision = byId('vision');
+    if (vision instanceof HTMLDetailsElement) vision.open = true;
+  });
+});
 handleHash();
 
 let frame = 0;

@@ -4,12 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#fff8f3">
-  <meta name="application-version" content="2.0.3">
-  <title>CV Du lịch — Kiều Xuân Mạnh | Vận hành homestay</title>
-  <meta name="description" content="Kiều Xuân Mạnh ứng tuyển vận hành homestay tại Buôn Ma Thuột, Đắk Lắk. Sẵn sàng học việc, hỗ trợ đón khách, truyền thông và tổ chức công việc.">
-  <meta property="og:title" content="CV Du lịch — Kiều Xuân Mạnh">
-  <meta property="og:description" content="Hành trình từ truyền thông và công nghệ đến vận hành homestay tại Đắk Lắk.">
-  <meta property="og:image" content="https://kieumanhcv.zenwork.io.vn/images/cao-nguyen.webp">
+  <meta name="application-version" content="2.0.4">
+  <title>CV Du lịch — Kiều Xuân Mạnh | Vận hành lưu trú &amp; chăm sóc khách</title>
+  <meta name="description" content="Kiều Xuân Mạnh ứng tuyển lễ tân, hỗ trợ vận hành homestay và khách sạn tại Buôn Ma Thuột, Đắk Lắk. Sẵn sàng vừa học vừa làm, có nền tảng truyền thông và công nghệ.">
+  <meta property="og:title" content="Kiều Xuân Mạnh — CV Du lịch | Vận hành lưu trú">
+  <meta property="og:description" content="Ứng tuyển vận hành homestay và khách sạn tại Buôn Ma Thuột, Đắk Lắk. Vừa học vừa làm, với nền tảng tự học, truyền thông và công nghệ.">
+  <meta property="og:image" content="https://kieumanhcv.zenwork.io.vn/images/cv-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CV Du lịch Kiều Xuân Mạnh, ứng tuyển vận hành lưu trú tại Buôn Ma Thuột, Đắk Lắk">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="vi_VN">
   <link rel="canonical" href="https://kieumanhcv.zenwork.io.vn/">
@@ -18,8 +21,8 @@
   <link rel="preload" as="font" href="fonts/lora-latin-wght-normal.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/lora-vietnamese-wght-normal.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="fonts/fonts.css">
-  <link rel="stylesheet" href="cv.css?v=2.0.3">
-  <script src="cv.js?v=2.0.3" defer></script>
+  <link rel="stylesheet" href="cv.css?v=2.0.4">
+  <script src="cv.js?v=2.0.4" defer></script>
 </head>
 <body id="top">
   <a href="#main" class="skip">Đến nội dung chính</a>
@@ -38,6 +41,10 @@
     <symbol id="case" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0M12 13v3"/></symbol>
     <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16m-8-8v16"/></symbol>
     <symbol id="stay" viewBox="0 0 32 32"><path d="M3 27h26M4 15 16 5l12 10M7 13v14m18-14v14M13 27v-8h6v8M22 8V5h4v7"/><path d="M16 11v4m-2-2h4"/></symbol>
+    <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 20v-3a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v3M16 4a3 3 0 0 1 0 6m2 3a4 4 0 0 1 3 4v3"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></symbol>
+    <symbol id="list-check" viewBox="0 0 24 24"><path d="m3 6 2 2 3-4m2 3h11M3 13l2 2 3-4m2 3h11M3 20l2 2 3-4m2 3h11"/></symbol>
+    <symbol id="wallet" viewBox="0 0 24 24"><path d="M4 7 18 4v3m-2 6h5m-1-5H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a1 1 0 0 0-1-1Z"/><path d="M14 12h7v5h-7a2.5 2.5 0 1 1 0-5Z"/><circle cx="15" cy="14.5" r=".5"/></symbol>
   </svg>
   <header>
     <nav class="nav wrap" aria-label="Điều hướng chính">
@@ -48,9 +55,9 @@
       <div class="links" id="menu">
         <a href="#main" aria-current="location">Giới thiệu</a>
         <a href="#skills">Năng lực</a>
-        <a href="#experience">Hành trình</a>
-        <a href="#projects">Dự án</a>
         <a href="#plan">Kế hoạch</a>
+        <a href="#projects">Dự án</a>
+        <a href="#experience">Hành trình</a>
       </div>
       <a class="btn primary contact" href="#contact">Liên hệ <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
       <button id="menuButton" type="button" hidden aria-expanded="false" aria-controls="menu" aria-label="Mở menu"><span></span><span></span></button>
@@ -63,15 +70,15 @@
         <div class="intro">
           <p class="kicker"><svg class="ico" aria-hidden="true"><use href="#sun"/></svg> Hồ sơ ứng tuyển <b>·</b> Du lịch &amp; lưu trú</p>
           <h1 id="name">Kiều Xuân <span>Mạnh<svg viewBox="0 0 215 16" preserveAspectRatio="none" aria-hidden="true"><path fill="#df9456" d="M1 12Q88-6 187 5Q204 6 215 10Q100 2 8 15L16 12Z"/><path stroke="#df9456" stroke-width="1.4" fill="none" d="M52 13Q140 2 207 12"/></svg></span></h1>
-          <p class="role">Vận hành homestay &amp; chăm sóc khách</p>
-          <p class="lead">Mình mong muốn phát triển lâu dài trong ngành lưu trú, từ đón khách đến quản lý homestay. Thế mạnh tự học, truyền thông và công nghệ sẽ giúp mình đóng góp ngay trong quá trình học nghề.</p>
+          <p class="role">Vận hành lưu trú &amp; chăm sóc khách</p>
+          <p class="lead">Mình muốn gắn bó lâu dài với homestay, khách sạn tại Đắk Lắk. Sẵn sàng vừa học vừa làm, vận dụng thế mạnh tự học, truyền thông và công nghệ để hỗ trợ đội ngũ.</p>
           <div class="facts">
             <span><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>Ưu tiên Buôn Ma Thuột, Đắk Lắk</span>
-            <span class="ready">Sẵn sàng học việc</span>
+            <span class="ready">Sẵn sàng vừa học vừa làm</span>
           </div>
           <div class="actions">
-            <a class="btn primary" href="#experience">Xem hành trình <svg class="ico" aria-hidden="true"><use href="#down"/></svg></a>
-            <a class="btn secondary" href="CV-Du-lich-Kieu-Xuan-Manh.pdf?v=2.0.3" download><svg class="ico" aria-hidden="true"><use href="#download"/></svg>Tải CV PDF</a>
+            <a class="btn primary" href="#contact">Trao đổi công việc <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
+            <a class="btn secondary" href="CV-Du-lich-Kieu-Xuan-Manh.pdf?v=2.0.4" download><svg class="ico" aria-hidden="true"><use href="#download"/></svg>Tải CV PDF</a>
           </div>
           <div class="paper-only address"><a href="tel:+84388000680">0388 000 680</a> · <a href="mailto:kieumanh2211@gmail.com">kieumanh2211@gmail.com</a> · <a href="https://kieumanhcv.zenwork.io.vn/">kieumanhcv.zenwork.io.vn</a></div>
         </div>
@@ -103,30 +110,80 @@
     </section>
 
     <section id="skills" class="section wrap">
-      <div class="section-title">
-        <p class="kicker">Năng lực</p>
+      <div class="candidate-brief" aria-label="Thông tin ứng tuyển">
+        <p class="kicker brief-kicker">Thông tin ứng tuyển</p>
+        <dl class="candidate-facts">
+          <div>
+            <dt>Vị trí ứng tuyển</dt>
+            <dd>Vận hành / hỗ trợ quản lý</dd>
+            <dd class="fact-note">Sẵn sàng bắt đầu từ lễ tân, hướng đến quản lý vận hành.</dd>
+          </div>
+          <div>
+            <dt>Hình thức làm việc</dt>
+            <dd>Vừa học vừa làm</dd>
+            <dd class="fact-note">Lương thử việc theo thỏa thuận.</dd>
+          </div>
+          <div>
+            <dt>Ngoại ngữ</dt>
+            <dd>Tiếng Anh A2</dd>
+            <dd class="fact-note">Tự đánh giá, giao tiếp cơ bản.</dd>
+          </div>
+          <div>
+            <dt>Học vấn</dt>
+            <dd>THPT · FPT Polytechnic</dd>
+            <dd class="fact-note">Hoàn thành học phần ngành Thiết kế đồ họa.</dd>
+          </div>
+        </dl>
+      </div>
+      <p class="paper-only language"><b>Ứng tuyển</b> · Vận hành / hỗ trợ quản lý, từ lễ tân. Tiếng Anh A2 (tự đánh giá), giao tiếp cơ bản.
+      <br><b>Đang học nghiệp vụ</b> · Đón khách, đặt phòng/OTA, phối hợp buồng phòng, giao ca và đối soát.</p>
+      <div class="section-title skill-section-title">
+        <p class="kicker">Giá trị đối với cơ sở lưu trú</p>
         <h2>Mình có thể đóng góp gì?</h2>
+        <p>Mình mong muốn trở thành một thành viên đáng tin cậy của đội ngũ, hiểu tiêu chuẩn phục vụ, chủ động nhận việc phù hợp và từng bước cải thiện chất lượng vận hành.</p>
+      </div>
+      <div class="ops-fit">
+        <div class="ops-intro">
+          <p class="kicker"><svg class="ico" aria-hidden="true"><use href="#stay"/></svg> Trọng tâm công việc</p>
+          <h3>Vận hành &amp; chăm sóc khách mỗi ngày</h3>
+          <p>Mình đang học nghiệp vụ lưu trú và sẵn sàng thực hành những nhóm việc sau dưới sự hướng dẫn, theo quy trình và quyền hạn được giao.</p>
+          <a class="text-link" href="#plan">Xem kế hoạch 90 ngày <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+        <ul class="ops-duties">
+          <li><span class="duty-icon"><svg class="ico" aria-hidden="true"><use href="#people"/></svg></span><div><h4>Đón khách &amp; hỗ trợ</h4><p>Nhận và trả phòng, tư vấn dịch vụ, tiếp nhận yêu cầu, học cách xử lý tình huống và thủ tục lưu trú.</p></div></li>
+          <li><span class="duty-icon"><svg class="ico" aria-hidden="true"><use href="#calendar"/></svg></span><div><h4>Đặt phòng &amp; OTA</h4><p>Kiểm tra đặt chỗ, thông tin giá, phòng trống, xác nhận và thay đổi lịch theo phân quyền.</p></div></li>
+          <li><span class="duty-icon"><svg class="ico" aria-hidden="true"><use href="#list-check"/></svg></span><div><h4>Phòng nghỉ &amp; giao ca</h4><p>Phối hợp buồng phòng, theo dõi tình trạng phòng, ghi nhận việc phát sinh và bàn giao cho ca sau.</p></div></li>
+          <li><span class="duty-icon"><svg class="ico" aria-hidden="true"><use href="#wallet"/></svg></span><div><h4>Thu tiền &amp; báo cáo</h4><p>Học thu tiền, đối soát booking, công nợ, doanh thu và dịch vụ phát sinh theo quy trình.</p></div></li>
+        </ul>
+      </div>
+      <div class="transfer-title">
+        <p class="kicker">Nền tảng đã tích lũy</p>
+        <h3>Thế mạnh mình mang đến đội ngũ</h3>
       </div>
       <div class="skills">
         <article>
           <div class="art" aria-hidden="true"></div>
           <h3>Tự học &amp; thích nghi</h3>
-          <p><strong class="core-strength">Tự học là điểm mạnh lớn nhất</strong> của mình. Tại FPT Polytechnic, mình rèn luyện khả năng tự tìm hiểu, thực hành, xin phản hồi và cải thiện liên tục.</p>
+          <span class="skill-tag">Thế mạnh cốt lõi</span>
+          <p><strong class="core-strength">Tự học là điểm mạnh lớn nhất</strong> mình rèn luyện tại FPT Polytechnic. Mình có thể vận dụng cách tự tìm hiểu, thực hành và tiếp nhận góp ý để nắm quy trình mới.</p>
         </article>
         <article>
           <div class="art" aria-hidden="true"></div>
           <h3>Hình ảnh &amp; truyền thông</h3>
-          <p>Chụp ảnh phòng, quay và dựng video, thiết kế đồ họa, lên nội dung mạng xã hội để khách hiểu rõ không gian và trải nghiệm tại homestay.</p>
+          <span class="skill-tag">Kinh nghiệm đã có</span>
+          <p>Từ kinh nghiệm Social Marketing, mình có thể chụp ảnh phòng, quay dựng video, thiết kế và viết nội dung Facebook, TikTok giới thiệu cơ sở.</p>
         </article>
         <article>
           <div class="art" aria-hidden="true"></div>
-          <h3>Chăm sóc khách</h3>
-          <p>Từ kinh nghiệm làm nội dung cộng đồng, mình có thể soạn hướng dẫn nhận phòng, tổng hợp câu hỏi thường gặp và ghi nhận góp ý của khách.</p>
+          <h3>Giao tiếp &amp; kết nối</h3>
+          <span class="skill-tag">Kỹ năng chuyển giao</span>
+          <p>Tận dụng kinh nghiệm chăm sóc khách hàng và hoạt động cộng đồng để lắng nghe nhu cầu, soạn hướng dẫn, tổng hợp câu hỏi và góp ý của khách.</p>
         </article>
         <article>
           <div class="art" aria-hidden="true"></div>
           <h3>Tổ chức &amp; công nghệ</h3>
-          <p>Từ kinh nghiệm xây dựng website và công cụ quản lý, mình có thể hỗ trợ thông tin phòng, danh sách kiểm tra, bàn giao ca và theo dõi bảo trì.</p>
+          <span class="skill-tag">Kinh nghiệm đã có</span>
+          <p>Từ website và công cụ quản lý đã xây dựng, mình có thể hỗ trợ cập nhật thông tin phòng, mẫu checklist giao ca, theo dõi công việc và báo cáo đơn giản.</p>
         </article>
       </div>
       <details id="digital" class="fold">
@@ -145,7 +202,118 @@
           <p><strong>Tiếng Anh A2</strong>Mình tự đánh giá ở mức giao tiếp cơ bản và đang luyện các tình huống đón khách, chỉ đường và xác nhận thông tin đặt phòng.</p>
         </div>
       </details>
-      <p class="paper-only language"><b>Ngoại ngữ</b> · Tiếng Anh A2 (tự đánh giá). Giao tiếp cơ bản, đang luyện các tình huống lễ tân.</p>
+
+    </section>
+
+    <section id="plan" class="section">
+      <div class="wrap">
+        <div class="section-title">
+          <p class="kicker">Kế hoạch đề xuất</p>
+          <h2>90 ngày đầu tại cơ sở lưu trú</h2>
+          <p>Mình sẵn sàng vừa học vừa làm với mức lương và thời hạn thử việc do hai bên thỏa thuận. Đây là kế hoạch để cùng đánh giá năng lực, bao gồm cả thời gian sau thử việc nếu hai bên tiếp tục hợp tác.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <div class="year">Ngày 01 – 30</div>
+            <h3>Vừa học vừa làm</h3>
+            <p>Học quy trình đồng thời thực hiện việc được phân công, từ nhận đặt phòng đến đón khách, phối hợp buồng phòng và giao ca. Chủ động hỏi khi chưa rõ và xin góp ý sau ca.</p>
+            <div class="step-check"><b>Cùng đánh giá</b><span>Checklist nghiệp vụ đã thực hành, chất lượng bàn giao và phản hồi của người hướng dẫn.</span></div>
+          </li>
+          <li>
+            <div class="year">Ngày 31 – 60</div>
+            <h3>Nhận việc được giao</h3>
+            <p>Tiếp nhận các việc đã đạt yêu cầu. Khi công việc hằng ngày ổn định, cùng chủ cơ sở thử một cải tiến nhỏ về giao ca, ảnh phòng, thông tin hoặc nội dung hỗ trợ khách.</p>
+            <div class="step-check"><b>Cùng đánh giá</b><span>Khả năng hoàn thành đúng quy trình, phối hợp đội ngũ và kết quả của việc cải tiến đã thống nhất.</span></div>
+          </li>
+          <li>
+            <div class="year">Ngày 61 – 90</div>
+            <h3>Cùng xem lại kết quả</h3>
+            <p>Cùng chủ cơ sở xem chất lượng phục vụ, phản hồi của khách, thời gian trả lời, sai sót đặt phòng và công suất nếu đủ dữ liệu, sau đó thống nhất bước tiếp theo.</p>
+            <div class="step-check"><b>Cùng đánh giá</b><span>Năng lực đảm nhiệm công việc, trách nhiệm tiếp theo và hiệu quả những thay đổi đã thử nghiệm.</span></div>
+          </li>
+        </ol>
+        <div class="work-agreement">
+          <div class="agreement-card">
+            <span class="agreement-icon"><svg class="ico" aria-hidden="true"><use href="#list-check"/></svg></span>
+            <h3>Cách mình phối hợp</h3>
+            <ul>
+              <li>Ưu tiên chất lượng phục vụ và hoàn thành trách nhiệm được phân công trong mỗi ca.</li>
+              <li>Tuân thủ quy trình, giữ thông tin khách cẩn thận và báo người phụ trách khi có việc vượt thẩm quyền.</li>
+              <li>Chủ động học, tiếp nhận góp ý, báo cáo việc đã làm và xin thống nhất trước khi đề xuất thay đổi.</li>
+            </ul>
+          </div>
+          <div class="agreement-card">
+            <span class="agreement-icon"><svg class="ico" aria-hidden="true"><use href="#people"/></svg></span>
+            <h3>Mình mong được thống nhất</h3>
+            <p>Mình mong được đồng hành với homestay, eco-stay hoặc khách sạn nhỏ coi trọng trải nghiệm khách, sẵn sàng hướng dẫn người mới và phát huy thêm năng lực truyền thông, công nghệ.</p>
+            <ul>
+              <li>Vị trí, phạm vi trách nhiệm, người hướng dẫn và tiêu chuẩn công việc.</li>
+              <li>Ca làm, thời điểm bắt đầu, thời hạn và thu nhập thử việc.</li>
+              <li>Đánh giá năng lực, trách nhiệm và mức thu nhập chính thức khi đạt yêu cầu.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="plan-actions">
+          <a class="btn primary" href="#contact">Trao đổi về vị trí phù hợp <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="text-link" href="#vision">Xem định hướng phát triển dài hạn <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="projects">
+      <div class="section-title">
+        <p class="kicker">Minh chứng năng lực</p>
+        <h2>Những việc mình đã làm</h2>
+        <p>Những sản phẩm có thể xem trực tiếp, giúp anh chị hình dung cách mình tự học, xây dựng nội dung và giải quyết công việc bằng công cụ số.</p>
+      </div>
+      <div class="projects">
+        <article>
+          <a href="https://guiyeuthuongvaodat.com/">
+            <img src="images/farm-cover.webp" alt="" loading="lazy" width="1000" height="525">
+            <h3>Farm Lê Lam Sơn <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></h3>
+          </a>
+          <span class="project-status">Website công khai</span>
+          <p class="paper-only project-print-desc">Website nông trại · câu chuyện địa phương</p>
+          <p>Tham gia xây dựng website kể câu chuyện canh tác thuận tự nhiên, giới thiệu không gian và thông tin dành cho người muốn ghé vườn.</p>
+          <p class="project-relevance"><b>Liên quan đến lưu trú</b> · Kể chuyện điểm đến, giới thiệu không gian và trải nghiệm bản địa.</p>
+          <a class="text-link" href="https://guiyeuthuongvaodat.com/">Xem website <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </article>
+        <article>
+          <a href="https://kieumanh.github.io/Portfolio/projects/kanban-studio-project/">
+            <img src="images/kanban-cover.webp" alt="" loading="lazy" width="1000" height="525">
+            <h3>Kanban Zen Studio <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></h3>
+          </a>
+          <span class="project-status">Công cụ đã xây dựng</span>
+          <p class="paper-only project-print-desc">Công cụ quản lý · checklist, tiến độ</p>
+          <p>Xây dựng bảng công việc, lịch, danh sách kiểm tra và theo dõi tiến độ để nhóm biết việc nào đang được phụ trách.</p>
+          <p class="project-relevance"><b>Liên quan đến lưu trú</b> · Gợi ý ứng dụng vào giao ca, phối hợp đội ngũ và theo dõi việc phát sinh.</p>
+          <a class="text-link" href="https://kanban.huongthiennature.com/">Dùng thử ứng dụng <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </article>
+        <article>
+          <a href="https://huongthiennature.com/vi/">
+            <img src="images/huong-cover.webp" alt="" loading="lazy" width="1000" height="525">
+            <h3>Hương Thiền Nature <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></h3>
+          </a>
+          <span class="project-status">Đang phát triển</span>
+          <p class="paper-only project-print-desc">Nền tảng nội dung · trải nghiệm số</p>
+          <p>Cùng phát triển nền tảng nội dung và trải nghiệm đọc về thiền, chánh niệm và lối sống tự nhiên.</p>
+          <p class="project-relevance"><b>Liên quan đến lưu trú</b> · Thiết kế thông tin dễ tiếp cận và xây câu chuyện cho trải nghiệm du lịch chậm.</p>
+          <a class="text-link" href="https://huongthiennature.com/vi/">Xem website <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </article>
+      </div>
+      <div class="proof-highlight">
+        <span class="proof-icon"><svg class="ico" aria-hidden="true"><use href="#book"/></svg></span>
+        <div>
+          <h3>Khả năng tự học được ghi nhận tại FPT Polytechnic</h3>
+          <p>Năm 2020, video báo cáo chuyến tham quan do mình xây dựng kịch bản và thực hiện được nhà trường đăng bài ghi nhận.</p>
+        </div>
+        <a class="text-link" href="https://kieumanh.github.io/Portfolio/projects/video-fpt/">Xem minh chứng <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
+      <div class="also">
+        <span>Dự án khác</span>
+        <a class="text-link" href="https://kieumanh.github.io/Portfolio/projects/so-no-an-tam/">Sổ Nợ An Tâm <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
+        <a class="text-link" href="https://kieumanh.github.io/Portfolio/projects/hoc-thien-da-nang/">Học Thiền Đà Nẵng <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
+        <a class="text-link" href="https://zenwork.io.vn/">Zenwork <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
+      </div>
     </section>
 
     <section class="story section" id="experience">
@@ -153,7 +321,7 @@
         <div class="journey-intro">
           <p class="kicker"><svg class="ico" aria-hidden="true"><use href="#route"/></svg> Hành trình</p>
           <h2>Học tập &amp; <br>làm việc</h2>
-          <p>Từ làm nội dung cho trường học đến giới thiệu một nông trại, mình thường bắt đầu bằng một câu hỏi. <em>Người lần đầu đến đây cần biết điều gì?</em></p>
+          <p>Từ truyền thông giáo dục đến thiết kế website, tổ chức công việc và hoạt động cộng đồng, mỗi giai đoạn giúp mình tích lũy nền tảng để bước vào nghề lưu trú. <em>Mình vẫn đang học và muốn tiến bộ qua công việc thực tế.</em></p>
           <a class="text-link" href="https://kieumanh.github.io/Portfolio/#learning">Học vấn &amp; chứng nhận <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
         </div>
         <ol class="timeline">
@@ -254,78 +422,20 @@
             <span class="milestone"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg></span>
             <div class="year">Hiện tại</div>
             <h3>Chuyển hướng sang vận hành lưu trú</h3>
-            <p>Mình đang học quản lý du lịch và vận hành kênh đặt phòng trực tuyến (OTA). Mình muốn bắt đầu từ lễ tân, phối hợp buồng phòng và từng bước học quản lý homestay.</p>
+            <p>Mình đang học quản lý du lịch, vận hành OTA, nghiệp vụ lễ tân và phối hợp buồng phòng để từng bước hướng đến quản lý lưu trú.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="section wrap" id="projects">
-      <div class="section-title">
-        <p class="kicker">Dự án</p>
-        <h2>Những việc mình đã làm</h2>
-      </div>
-      <div class="projects">
-        <article>
-          <a href="https://guiyeuthuongvaodat.com/">
-            <img src="images/farm-cover.webp" alt="" loading="lazy" width="1000" height="525">
-            <h3>Farm Lê Lam Sơn <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></h3>
-          </a>
-          <p>Kể câu chuyện canh tác thuận tự nhiên qua website, giúp người muốn ghé vườn biết trước về nơi mình sắp đến.</p>
-        </article>
-        <article>
-          <a href="https://kieumanh.github.io/Portfolio/projects/kanban-studio-project/">
-            <img src="images/kanban-cover.webp" alt="" loading="lazy" width="1000" height="525">
-            <h3>Kanban Zen Studio <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></h3>
-          </a>
-          <p>Xây dựng bảng công việc, lịch và danh sách kiểm tra để cả nhóm biết ai đang phụ trách việc gì.</p>
-          <a class="text-link" href="https://kanban.huongthiennature.com/">Dùng thử ứng dụng <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
-        </article>
-        <article>
-          <a href="https://huongthiennature.com/vi/">
-            <img src="images/huong-cover.webp" alt="" loading="lazy" width="1000" height="525">
-            <h3>Hương Thiền Nature <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></h3>
-          </a>
-          <p>Đang cùng phát triển nội dung và trải nghiệm đọc cho một nền tảng trực tuyến về thiền, chánh niệm và lối sống tự nhiên.</p>
-        </article>
-      </div>
-      <div class="also">
-        <span>Dự án khác</span>
-        <a class="text-link" href="https://kieumanh.github.io/Portfolio/projects/so-no-an-tam/">Sổ Nợ An Tâm <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
-        <a class="text-link" href="https://kieumanh.github.io/Portfolio/projects/hoc-thien-da-nang/">Học Thiền Đà Nẵng <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
-        <a class="text-link" href="https://zenwork.io.vn/">Zenwork <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
-      </div>
-    </section>
-
-    <section id="plan" class="section">
+    <section class="section direction" id="direction" aria-label="Định hướng phát triển dài hạn">
       <div class="wrap">
-        <div class="section-title">
-          <p class="kicker">Kế hoạch đề xuất</p>
-          <h2>90 ngày đầu tại homestay</h2>
-          <p>Mình sẵn sàng học việc với mức lương thử việc và thời hạn do hai bên thỏa thuận. Kế hoạch này bao gồm cả thời gian sau thử việc nếu hai bên tiếp tục hợp tác.</p>
-        </div>
-        <ol class="steps">
-          <li>
-            <div class="year">Ngày 01 – 30</div>
-            <h3>Vừa học vừa làm</h3>
-            <p>Học quy trình đồng thời thực hiện công việc được phân công dưới sự hướng dẫn, từ nhận đặt phòng, đón khách đến trả phòng và bàn giao ca. Cuối ca, đối chiếu tiêu chuẩn và xin góp ý để tiến bộ.</p>
-          </li>
-          <li>
-            <div class="year">Ngày 31 – 60</div>
-            <h3>Nhận việc được giao</h3>
-            <p>Phụ trách các đầu việc đã đạt yêu cầu. Khi được đồng ý, chuẩn hóa giao ca, ảnh phòng, nội dung giới thiệu và những việc khách thường cần hỗ trợ.</p>
-          </li>
-          <li>
-            <div class="year">Ngày 61 – 90</div>
-            <h3>Cùng xem lại kết quả</h3>
-            <p>Cùng chủ homestay xem phản hồi, tốc độ trả lời, sai sót đặt phòng và công suất nếu đủ dữ liệu. Thống nhất bước tiếp theo.</p>
-          </li>
-        </ol>
-        <details class="fold ecosystem" id="vision" open>
+        <details class="fold ecosystem" id="vision">
           <summary class="ecosystem-summary">
             <span>
               <span class="vision-label">Định hướng mình đang theo đuổi</span>
               <span class="vision-title">Hệ sinh thái du lịch quanh homestay / khách sạn</span>
+              <span class="vision-preview">Website, đặt phòng, cẩm nang, thành viên, cộng đồng, truyền thông và đối tác. Xem sơ đồ 7 trụ cột và lộ trình phát triển cùng cơ sở.</span>
             </span>
             <svg class="ico" aria-hidden="true"><use href="#plus"/></svg>
           </summary>
@@ -469,8 +579,8 @@
       <div class="wrap connect">
         <div>
           <p class="kicker"><svg class="ico" aria-hidden="true"><use href="#sun"/></svg> Liên hệ</p>
-          <h2>Gặp nhau ở Đắk Lắk?</h2>
-          <p>Mình mong được cùng anh chị trao đổi về ca làm, cách hướng dẫn người mới và những việc homestay đang cần hỗ trợ.</p>
+          <h2>Trao đổi cơ hội làm việc</h2>
+          <p>Mình mong được nghe anh chị đang cần người hỗ trợ ở nhóm việc nào, cách tổ chức ca và tiêu chuẩn phục vụ ra sao. Nếu phù hợp, hai bên có thể thống nhất vị trí và mục tiêu học việc, từng bước xây dựng sự tin cậy qua kết quả thực tế.</p>
           <div class="actions">
             <a class="btn primary" href="https://zalo.me/0388000680">Nhắn Zalo <svg class="ico" aria-hidden="true"><use href="#diagonal"/></svg></a>
             <a class="btn secondary" href="mailto:kieumanh2211@gmail.com?subject=Trao%20%C4%91%E1%BB%95i%20c%C6%A1%20h%E1%BB%99i%20l%C3%A0m%20vi%E1%BB%87c">Gửi email <svg class="ico" aria-hidden="true"><use href="#mail"/></svg></a>
@@ -484,12 +594,12 @@
         </address>
       </div>
     </section>
-    <div class="paper-only closing"><b>Nguyện vọng</b> · Vừa học vừa làm với lương thử việc theo thỏa thuận, hướng đến quản lý vận hành lâu dài.<br><b>Định hướng</b> · Hệ sinh thái du lịch quanh cơ sở lưu trú gồm <a href="https://kieumanhcv.zenwork.io.vn/#vision">website, đặt phòng, cẩm nang, thành viên, cộng đồng, truyền thông và đối tác</a>.</div>
+    <div class="paper-only closing"><b>Nguyện vọng</b> · Vừa học vừa làm, lương thử việc thỏa thuận. Hướng đến quản lý vận hành. Trao đổi ca làm.<br><b>Kế hoạch</b> · <a href="https://kieumanhcv.zenwork.io.vn/#plan">30–60–90 ngày</a> học theo chuẩn, nhận việc đạt yêu cầu, cùng đánh giá kết quả.<br><b>Định hướng</b> · <a href="https://kieumanhcv.zenwork.io.vn/#vision">Hệ sinh thái du lịch 7 trụ cột quanh cơ sở lưu trú</a>.</div>
   </main>
   <footer>
     <div class="wrap">
       <a href="https://zenwork.io.vn/" aria-label="Ghé thăm Zenwork"><img src="images/zenwork-horizontal.svg" width="116" height="25" alt="Zenwork"></a>
-      <span>© 2026 Kiều Xuân Mạnh <b>·</b> CV Du lịch v2.0.3</span>
+      <span>© 2026 Kiều Xuân Mạnh <b>·</b> CV Du lịch v2.0.4</span>
       <button type="button" id="print" hidden><svg class="ico" aria-hidden="true"><use href="#download"/></svg> In / lưu CV</button>
     </div>
   </footer>
