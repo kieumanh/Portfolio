@@ -61,9 +61,77 @@ document.addEventListener('keydown', event => {
 });
 matchMedia('(max-width:970px)').addEventListener('change', () => showMenu(false));
 byId('print').addEventListener('click', () => window.print());
+// The ecosystem is readable as ordinary anchor links without JavaScript.
+const ecoTablist = document.querySelector('[data-eco-tabs]');
+const ecoTabs = [...(ecoTablist?.querySelectorAll('[data-pillar]') || [])];
+const ecoPanels = ecoTabs.map(tab => byId('pillar-' + tab.dataset.pillar));
+let currentPillar = 0;
+function selectPillar(index, focus = false) {
+  if (!ecoPanels[index]) return;
+  currentPillar = index;
+  const position = byId('eco-position');
+  if (position) position.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(ecoTabs.length).padStart(2, '0');
+  ecoTabs.forEach((tab, i) => {
+    const selected = i === index;
+    tab.setAttribute('aria-selected', String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+    ecoPanels[i].hidden = !selected;
+  });
+  if (focus) ecoTabs[index].focus({preventScroll:true});
+}
+if (ecoTabs.length && ecoPanels.every(Boolean)) {
+  ecoTablist.setAttribute('role', 'tablist');
+  ecoTabs.forEach((tab, i) => {
+    tab.setAttribute('role', 'tab');
+    tab.setAttribute('aria-controls', ecoPanels[i].id);
+    ecoPanels[i].setAttribute('role', 'tabpanel');
+    ecoPanels[i].setAttribute('aria-labelledby', tab.id);
+    ecoPanels[i].tabIndex = 0;
+    tab.addEventListener('click', event => {
+      event.preventDefault();
+      selectPillar(i);
+      schedule();
+    });
+    tab.addEventListener('keydown', event => {
+      let next;
+      switch (event.key) {
+        case 'ArrowRight': case 'ArrowDown': next = (i + 1) % ecoTabs.length; break;
+        case 'ArrowLeft': case 'ArrowUp': next = (i + ecoTabs.length - 1) % ecoTabs.length; break;
+        case 'Home': next = 0; break;
+        case 'End': next = ecoTabs.length - 1; break;
+        case ' ': next = i; break;
+        default: return;
+      }
+      event.preventDefault();
+      selectPillar(next, true);
+      schedule();
+    });
+  });
+  selectPillar(0);
+  const ecoSwitch = document.querySelector('[data-eco-switch]');
+  if (ecoSwitch) {
+    ecoSwitch.hidden = false;
+    byId('eco-prev').addEventListener('click', () => {
+      selectPillar((currentPillar + ecoTabs.length - 1) % ecoTabs.length);
+      schedule();
+    });
+    byId('eco-next').addEventListener('click', () => {
+      selectPillar((currentPillar + 1) % ecoTabs.length);
+      schedule();
+    });
+  }
+}
 function handleHash() {
   const target = document.getElementById(location.hash.slice(1));
+  if (!target) return;
   if (target instanceof HTMLDetailsElement) target.open = true;
+  const panelIndex = ecoPanels.indexOf(target);
+  if (panelIndex !== -1) {
+    const disclosure = target.closest('details');
+    if (disclosure) disclosure.open = true;
+    selectPillar(panelIndex);
+    requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+  }
 }
 window.addEventListener('hashchange', handleHash);
 handleHash();

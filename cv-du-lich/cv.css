@@ -105,11 +105,11 @@ summary .ico {transition:transform .3s}
 .text-link {display:inline-flex;gap:5px;min-height:40px;font-weight:600;font-size:.92rem;color:var(--plum)}
 .text-link .ico {width:1em;height:1em;stroke-width:2}
 .timeline,.steps {list-style:none}
-.timeline li {padding:0 0 33px 62px;position:relative}
-.timeline li:not(:last-child)::before {content:"";position:absolute;left:21px;top:42px;bottom:-1px;border-left:1.5px dashed #b89cb9}
-.timeline li:last-child {padding-bottom:0}
+.timeline > li {padding:0 0 33px 62px;position:relative}
+.timeline > li:not(:last-child)::before {content:"";position:absolute;left:21px;top:42px;bottom:-1px;border-left:1.5px dashed #b89cb9}
+.timeline > li:last-child {padding-bottom:0}
 .milestone {position:absolute;top:0;left:0;background:var(--glass);border:1px solid #cfb9d7;border-radius:50%;width:43px;height:43px;display:grid;place-items:center;color:var(--plum);box-shadow:0 3px 14px #6331660d;transition:transform .25s var(--ease)}
-.timeline li:last-child .milestone {background:var(--plum);border-color:var(--plum);color:white}
+.timeline > li:last-child .milestone {background:var(--plum);border-color:var(--plum);color:white}
 .year {margin-bottom:6px;letter-spacing:.09em}
 .timeline p {margin-top:5px}
 .timeline .text-link {margin-top:3px;font-size:.86rem}
@@ -173,7 +173,7 @@ footer button {gap:6px;font-weight:600;color:var(--plum);min-height:40px}
   .btn:hover {transform:translateY(-3px);box-shadow:0 8px 18px #4f265d40}
   .text-link:hover,address a:hover,footer button:hover {text-decoration:underline}
   .skills article:hover .art {transform:perspective(600px) rotateY(-8deg) rotateZ(-4deg) translateY(-5px)}
-  .timeline li:hover .milestone {transform:scale(1.08)}
+  .timeline > li:hover .milestone {transform:scale(1.08)}
   .projects a:hover img {transform:translateY(-6px);box-shadow:0 0 0 1px #e9d5ec,0 15px 23px #4e24552b}
   .projects a:hover h3,summary:hover,#music button:hover {color:#8c456c}
   .btn .ico,.text-link .ico {transition:transform .25s var(--ease)}
@@ -278,8 +278,8 @@ footer button {gap:6px;font-weight:600;color:var(--plum);min-height:40px}
   .journey-intro h2 {font-size:2.2rem;margin:10px 0 13px}
   .journey-intro h2 br {display:none}
   .journey-intro em {font-size:1.25rem;margin:9px 0}
-  .timeline li {padding-left:52px;padding-bottom:27px}
-  .timeline li:not(:last-child)::before {left:17px;top:34px}
+  .timeline > li {padding-left:52px;padding-bottom:27px}
+  .timeline > li:not(:last-child)::before {left:17px;top:34px}
   .milestone {width:35px;height:35px}
   .milestone .ico {width:17px}
   .timeline h3,.projects h3 {font-size:1.12rem}
@@ -351,7 +351,7 @@ footer button {gap:6px;font-weight:600;color:var(--plum);min-height:40px}
 }
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after {scroll-behavior:auto!important;transition:none!important;animation:none!important}
-  .btn:hover,.skills article:hover .art,.projects a:hover img,.timeline li:hover .milestone {transform:none}
+  .btn:hover,.skills article:hover .art,.projects a:hover img,.timeline > li:hover .milestone {transform:none}
 }
 @media screen and (max-width:970px) {
   #play[aria-pressed=false] {padding:0}
@@ -360,7 +360,7 @@ footer button {gap:6px;font-weight:600;color:var(--plum);min-height:40px}
 @media print {
   @page {size:A4;margin:11mm 14mm}
   body {font-size:9.2pt;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  header,footer,#music,#topbtn,.skip,.landscape,.edge,.actions,.flight,.stamp,.tape,.postcard figcaption,.fold,.art,.section-title .kicker,.journey-intro :not(h2),.milestone,.timeline .text-link,.projects .text-link,.projects img,.projects p,.projects .ico,.also,#plan,#contact,.skills article+article::before,.timeline li::before,.journey-intro br,h1 span svg {display:none!important}
+  header,footer,#music,#topbtn,.skip,.landscape,.edge,.actions,.flight,.stamp,.tape,.postcard figcaption,.fold,.art,.section-title .kicker,.journey-intro :not(h2),.milestone,.timeline .text-link,.projects .text-link,.projects img,.projects p,.projects .ico,.also,#plan,#contact,.skills article+article::before,.timeline > li::before,.journey-intro br,h1 span svg {display:none!important}
   .paper-only {display:block!important}
   .wrap:not(.nav),.section,#skills {width:100%;max-width:none;margin:0;padding:0}
   .hero,.story {background:none}
@@ -383,8 +383,8 @@ footer button {gap:6px;font-weight:600;color:var(--plum);min-height:40px}
   .skills article,.journey,.projects article {display:block;text-align:left;padding:0}
   .skills p,.timeline p {font-size:8.75pt;line-height:1.42;margin:1.5pt 0 0}
   .language,.closing {padding:7pt 9pt;background:#f7eff7;border-radius:5pt;margin-top:9pt;font-size:8.8pt;color:var(--plum-deep)}
-  .timeline li {padding:0 0 5pt 85pt;break-inside:avoid}
-  .timeline li:last-child {padding-bottom:0}
+  .timeline > li {padding:0 0 5pt 85pt;break-inside:avoid}
+  .timeline > li:last-child {padding-bottom:0}
   .year {position:absolute;top:0;left:0;font-size:8.4pt;letter-spacing:.025em}
   #projects .section-title {display:none}
   .projects {grid-template-columns:auto auto auto;gap:0 8pt;margin-top:11pt}
@@ -404,4 +404,252 @@ footer button {gap:6px;font-weight:600;color:var(--plum);min-height:40px}
   .nav:has(#menuButton[hidden]) .links a {font-size:.78rem;min-height:32px}
   body:has(#menuButton[hidden]) .hero-inner {padding-top:180px}
   html:has(#menuButton[hidden]) {scroll-padding-top:162px}
+}
+
+/* Learning credentials: practical relevance first, original documents on demand. */
+.credential-glance {
+  list-style:none;display:grid;gap:7px;padding:0;margin:14px 0 0;
+}
+.credential-glance li {
+  display:grid;grid-template-columns:minmax(110px,.85fr) minmax(0,2fr);gap:8px;
+  align-items:start;padding:10px 13px;border-left:2px solid #b59abd;
+  border-radius:0 10px 10px 0;background:#fffdfba3;
+  font-size:.88rem;line-height:1.6;color:var(--muted);
+}
+.credential-glance strong {color:var(--plum);font:700 .92rem/1.55 var(--heading)}
+.credential-fold {margin-top:13px;border-radius:17px}
+.credential-fold summary {font-size:.91rem;padding:13px 15px}
+.credential-list {padding:0 14px 16px;display:grid;gap:13px}
+.credential {
+  min-width:0;padding:16px;border:1px solid #e4d7e4;border-radius:15px;
+  background:#fffdfbf0;
+}
+.credential h4 {
+  color:var(--plum-deep);font:750 1.045rem/1.45 var(--heading);
+  letter-spacing:-.015em;margin:5px 0 0;overflow-wrap:anywhere;
+}
+.timeline .credential .credential-tag {
+  color:var(--plum);font-size:.72rem;font-weight:700;line-height:1.5;letter-spacing:.025em;margin:0;
+}
+.timeline .credential .credential-issuer {font-size:.81rem;font-weight:600;margin:4px 0 9px}
+.timeline .credential p {font-size:.88rem;line-height:1.65}
+.credential-proof {
+  display:grid;grid-template-columns:84px minmax(0,1fr);align-items:center;gap:11px;
+  border-radius:11px;margin-top:13px;padding:7px;background:#f8f2f7;border:1px solid #e8dbe8;
+  color:var(--plum);font-size:.81rem;font-weight:600;line-height:1.45;
+  transition:background-color .24s var(--ease),border-color .24s var(--ease);
+}
+.credential-proof img {
+  width:100%;height:auto;border-radius:5px;box-shadow:0 1px 6px #4d295c1a;
+}
+.credential-proof span {display:flex;gap:5px;align-items:center}
+.credential-proof .ico,.credential-verify .ico {width:1em;height:1em}
+.credential-verify {
+  display:inline-flex;gap:5px;align-items:center;min-height:44px;margin-top:3px;
+  font-size:.78rem;font-weight:600;color:var(--plum);
+}
+.timeline .credential-context {
+  margin:0;padding:10px 12px;color:var(--muted);font-size:.79rem;line-height:1.6;
+}
+@media (hover:hover) and (pointer:fine) {
+  .credential-proof:hover {background:#f0e6f1;border-color:#c8b0cb}
+  .credential-verify:hover {text-decoration:underline}
+}
+/* Tourism proposal. The seven orbit nodes map directly to their accessible descriptions. */
+.ecosystem {
+  margin-top:clamp(34px,5vw,60px);border-radius:26px;
+  background:radial-gradient(ellipse at 2% 0%,#f9e5d166,transparent 46%),
+    linear-gradient(145deg,#fffdfbf2,#f7eef9e8);
+  box-shadow:var(--rim),0 14px 38px #49265a0c;
+}
+.ecosystem-summary {padding:clamp(20px,3vw,32px);gap:18px}
+.ecosystem-summary > span:first-child {display:grid;gap:7px;min-width:0}
+.vision-label {
+  color:var(--plum);font:700 .72rem/1.5 var(--body);letter-spacing:.07em;
+  text-transform:uppercase;
+}
+.vision-title {
+  display:block;font:600 clamp(1.26rem,2.5vw,2.06rem)/1.35 var(--display);
+  letter-spacing:-.03em;color:var(--plum-deep);text-wrap:balance;
+}
+.ecosystem-summary > .ico {
+  width:37px;height:37px;border:1px solid #cdb5cd;padding:8px;
+  border-radius:50%;background:#fffdfb79;
+}
+.ecosystem-content {padding:0 clamp(18px,3vw,32px) clamp(22px,3vw,32px)}
+.vision-intro {line-height:1.8;max-width:880px;text-wrap:pretty}
+.ecosystem-layout {
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.94fr);
+  gap:clamp(16px,3vw,36px);align-items:center;margin:26px 0 32px;
+}
+.eco-figure {
+  min-width:0;width:100%;margin:0;
+  background:radial-gradient(circle at 50% 47%,#f6e4d6a3,transparent 49%),
+    radial-gradient(circle at 50% 50%,#eee0f1a8,transparent 72%),
+    linear-gradient(145deg,#fffaf7,#fcf7fc);
+  border:1px solid #e5d5e5;border-radius:22px;
+  padding:clamp(8px,1.45vw,16px);
+}
+.eco-map {
+  width:100%;max-width:515px;aspect-ratio:1;margin:0 auto;position:relative;
+  isolation:isolate;container-type:inline-size;
+}
+.eco-spokes {position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none}
+.eco-hub,.eco-node {
+  position:absolute;aspect-ratio:1;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;line-height:1.3;
+  border-radius:50%;
+}
+.eco-hub {
+  left:50%;top:50%;width:34%;transform:translate(-50%,-50%);
+  gap:4px;padding:5px;background:radial-gradient(ellipse at 30% 15%,#81528a,#51315e 69%,#392542);
+  color:#fff9f3;box-shadow:inset 0 1px 1px #fff8f18a,0 9px 24px #56326440;
+  border:1px solid #a47fa6;
+}
+.eco-hub .ico {width:clamp(17px,6.6cqi,34px);height:clamp(17px,6.6cqi,34px);color:#f9dabd}
+.eco-hub strong {
+  font:750 clamp(.72rem,3.1cqi,1.05rem)/1.32 var(--heading);
+  letter-spacing:-.025em;
+}
+.eco-hub span {font-size:clamp(.56rem,2.3cqi,.73rem);color:#f5e3f3;max-width:92%}
+.eco-nodes {position:absolute;inset:0}
+.eco-node {
+  width:24%;left:var(--x);top:var(--y);
+  transform:translate(-50%,-50%);gap:4px;padding:6px;
+  color:#54375d;background:linear-gradient(145deg,#fffdfb,#f4e8f5);
+  border:1px solid #d3bcd8;box-shadow:inset 0 1px 0 #fff,0 6px 14px #57326314;
+  transition:background-color .25s var(--ease),box-shadow .25s var(--ease),
+    border-color .25s var(--ease),transform .25s var(--ease);
+}
+.eco-node[data-pillar="website"] {--x:50%;--y:12.5%}
+.eco-node[data-pillar="booking"] {--x:79.3%;--y:26.6%}
+.eco-node[data-pillar="guide"] {--x:86.5%;--y:58.4%}
+.eco-node[data-pillar="membership"] {--x:66.3%;--y:83.8%}
+.eco-node[data-pillar="community"] {--x:33.7%;--y:83.8%}
+.eco-node[data-pillar="marketing"] {--x:13.5%;--y:58.4%}
+.eco-node[data-pillar="partners"] {--x:20.7%;--y:26.6%}
+.eco-node-en {
+  color:inherit;font:750 clamp(.68rem,2.95cqi,.96rem)/1.22 var(--heading);
+  letter-spacing:-.03em;text-wrap:balance;
+}
+.eco-node-vi {font-size:clamp(.63rem,2.55cqi,.8rem);line-height:1.32;text-wrap:balance}
+.eco-node[aria-selected="true"] {
+  background:linear-gradient(140deg,#fff7e8,#f5dcca);border:2px solid #976187;
+  box-shadow:0 0 0 3px #d9b6d03b,0 5px 13px #60377123,inset 0 1px 0 #fff;
+  color:#4c2e59;
+}
+.eco-node:focus-visible {border-radius:50%;outline-offset:3px}
+.eco-figure figcaption {
+  padding:4px 5px 7px;color:var(--muted);text-align:center;
+  font-size:.78rem;line-height:1.5;
+}
+.eco-panels {min-width:0;display:grid;gap:14px}
+.eco-panel {
+  min-width:0;padding:clamp(18px,2.6vw,29px);border-radius:22px;
+  background:#fffdfbe8;border:1px solid #e5d6e4;box-shadow:var(--rim);
+}
+.eco-panel .eco-index {
+  font:700 .76rem/1.5 var(--body);letter-spacing:.055em;text-transform:uppercase;color:var(--plum);
+}
+.eco-index span {color:#80522f}
+.eco-panel h4 {margin:9px 0 11px;color:var(--plum-deep);font:600 clamp(1.32rem,2vw,1.76rem)/1.34 var(--display);letter-spacing:-.027em}
+.eco-panel .eco-purpose {margin:0 0 10px;color:var(--plum);font-weight:600;line-height:1.55;text-wrap:pretty}
+.eco-panel p:not(.eco-index) {font-size:.94rem}
+.eco-outcomes {margin:18px 0 0;display:grid;gap:12px}
+.eco-outcomes div {border-top:1px solid #e6d9e4;padding-top:12px}
+.eco-outcomes dt {font:700 .85rem var(--heading);color:var(--plum-deep);margin-bottom:4px}
+.eco-outcomes dd {margin:0;color:var(--muted);font-size:.875rem;line-height:1.6}
+.eco-roadmap {border-top:1px solid #e1d1df;padding-top:23px}
+.eco-roadmap > .kicker {margin-bottom:15px;letter-spacing:.06em;color:var(--plum)}
+.eco-roadmap ol {list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.eco-roadmap li {min-width:0;border:1px solid #e3d4e3;background:#fffdfba1;border-radius:16px;padding:15px 17px}
+.eco-phase {font-size:.72rem;font-weight:700;letter-spacing:.065em;text-transform:uppercase;color:var(--plum)}
+.eco-roadmap h4 {font:750 1rem/1.4 var(--heading);margin:6px 0 7px}
+.eco-roadmap li p {font-size:.86rem;line-height:1.6}
+.vision-note {margin-top:22px;font-size:.86rem;line-height:1.7}
+.vision-contact {margin-top:8px;font-size:.87rem}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .eco-node:hover {
+    transform:translate(-50%,-50%) scale(1.045);
+    border-color:#a57fac;box-shadow:0 7px 19px #4d295c25;
+  }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .eco-panel:not([hidden]) {animation:arrive .24s var(--ease)}
+}
+@container (max-width:350px) {
+  .eco-node {gap:0;padding:4px;width:25%}
+  .eco-node-en {display:none}
+  .eco-node-vi {font:700 clamp(.64rem,3.65cqi,.825rem)/1.18 var(--heading)}
+  .eco-hub {gap:2px}
+  .eco-hub span {max-width:92%;font-size:clamp(.51rem,2.6cqi,.68rem)}
+}
+@media screen and (max-width:1000px) {
+  .ecosystem-layout {grid-template-columns:minmax(0,1fr);gap:13px;margin:21px 0 26px}
+  .eco-figure {max-width:550px;justify-self:center}
+  .eco-panels {width:100%}
+}
+@media screen and (max-width:760px) {
+  .credential-glance li {grid-template-columns:minmax(0,1fr);gap:2px;padding:8px 11px}
+  .credential-fold summary {padding:12px 13px;font-size:.86rem}
+  .credential-list {padding:0 9px 12px;gap:10px}
+  .credential {padding:12px}
+  .credential h4 {font-size:.96rem}
+  .credential-proof {grid-template-columns:65px minmax(0,1fr);gap:8px;font-size:.75rem}
+  .timeline .credential-context {padding:7px 8px}
+  .ecosystem {border-radius:22px}
+  .ecosystem-summary {padding:18px 17px;gap:11px}
+  .vision-label {font-size:.68rem;letter-spacing:.035em}
+  .vision-title {font-size:1.32rem}
+  .ecosystem-summary > .ico {width:32px;height:32px;padding:7px}
+  .ecosystem-content {padding:0 13px 19px}
+  .vision-intro {font-size:.925rem;padding-inline:4px}
+  .eco-figure {padding:6px;border-radius:17px}
+  .eco-panel {padding:17px;border-radius:17px}
+  .eco-panel h4 {font-size:1.42rem}
+  .eco-panel .eco-purpose {font-size:.9rem}
+  .eco-roadmap {padding-inline:4px}
+  .eco-roadmap ol {grid-template-columns:minmax(0,1fr);gap:9px}
+  .eco-roadmap li {padding:13px 15px}
+  .vision-note,.vision-contact {margin-inline:4px}
+}
+@media screen and (max-width:372px) {
+  .ecosystem-content {padding-inline:9px}
+  .eco-figure {padding:4px}
+  .eco-figure figcaption {font-size:.72rem}
+  .eco-hub .ico {width:19px;height:19px}
+}
+@media print {
+  .credentials {display:none!important}
+  .credential-print a,.closing a {color:var(--plum);text-decoration:underline}
+  .timeline > li {padding-bottom:4pt}
+  .timeline > li:last-child {padding-bottom:0}
+}
+@media print {
+  /* Keep the updated certificate and ecosystem summary on one A4 page. */
+  .hero {padding-bottom:8pt}
+  .section-title,.journey-intro,#skills .section-title {margin:10pt 0 5pt}
+  .language,.closing {margin-top:7pt;padding:6pt 9pt}
+  .projects {margin-top:9pt}
+}
+.eco-switch {
+  display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;
+  gap:10px;color:var(--plum);font-size:.84rem;font-weight:600;
+}
+.eco-switch button {
+  display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:5px 11px;
+  border:1px solid #d5bfd6;border-radius:99px;background:#fffdfbe8;
+  transition:border-color .2s var(--ease),background-color .2s var(--ease);
+}
+.eco-switch button:first-child {justify-self:start}
+.eco-switch button:last-child {justify-self:end}
+#eco-prev .ico {transform:rotate(180deg)}
+.eco-switch #eco-position {font:700 .8rem var(--heading);font-variant-numeric:tabular-nums;letter-spacing:.06em}
+@media (hover:hover) and (pointer:fine) {
+  .eco-switch button:hover {border-color:#a57fac;background:#f6e8f4}
+}
+@container (max-width:350px) {
+  .eco-hub span {display:none}
+  .eco-hub strong {font-size:clamp(.69rem,3.9cqi,.91rem);line-height:1.3}
+  .eco-hub .ico {height:clamp(18px,6.9cqi,25px);width:clamp(18px,6.9cqi,25px)}
 }
