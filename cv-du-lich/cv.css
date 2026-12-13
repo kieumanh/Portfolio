@@ -66,7 +66,7 @@ h1 span svg {position:absolute;bottom:-.057em;width:104%;height:.185em;left:0;tr
 .memory {position:relative;perspective:1100px;display:flex;justify-content:center;align-items:center;transform:translate(-3%,-2%)}
 .postcard {position:relative;width:clamp(254px,21.4vw,331px);background:linear-gradient(120deg,#fffdfa,#fffaf2);box-shadow:0 23px 42px #33103142,0 4px 9px #39132f30,inset 0 0 0 1px #fffee8;border-radius:3px;transform-style:preserve-3d;transform:rotateZ(6deg) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s var(--ease);padding:clamp(11px,1vw,16px);padding-bottom:0}
 .photo {overflow:hidden;aspect-ratio:1/1.14;background:#edd8c2}
-.photo img {width:100%;height:100%;object-fit:cover;filter:brightness(1.095) saturate(.93) sepia(.08);object-position:48% 58%}
+.photo img {width:100%;height:100%;object-fit:cover;filter:brightness(1.18) contrast(.89) saturate(1.02);filter:url(#portrait-light);object-position:48% 58%}
 .postcard figcaption {height:clamp(55px,4.6vw,73px);display:grid;place-items:center}
 .signature {width:53%;transform:rotate(-5deg) translateZ(2px);color:#492554}
 .stamp {position:absolute;right:-20%;bottom:-6%;width:40%;background:#fff6e9;border-radius:50%;padding:1.1%;transform:translateZ(13px) rotate(10deg);box-shadow:0 2px 4px #2d143624;color:#6d3a60;font:700 10.5px var(--heading);letter-spacing:2px}
@@ -882,3 +882,7 @@ footer button {gap:6px;font-weight:600;color:var(--plum);min-height:40px}
 @media print {
   .improvement {display:none!important}
 }
+
+/* Lift shadows on the original photograph without recreating facial details. */
+.portrait-lighting {position:absolute;width:0;height:0;pointer-events:none}
+@media print { .photo img {filter:url(#portrait-light)} }
